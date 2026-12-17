@@ -92,3 +92,10 @@ git config core.hooksPath .githooks
   `data/bushro.json` / `data/bushro_uz.json` are published.
 - The dictionary texts are scraped from public digital editions and may contain
   occasional extraction artifacts; the renderer cleans up many of them.
+
+
+## Ўзбекча қисқа тавсиф
+
+Тўртта арабча луғат, ўзаклар қидируви ва офлайн (PWA) ишлашни қўллаб-қувватловчи луғат веб-иловаси.
+
+- **Эслатма:** `Live` ҳаволаси ва луғат маълумотлари (47 MB) офлайн юкланиш тартибини репозиторийнинг GitHub Pages созламалари билан текшириб туринг.
