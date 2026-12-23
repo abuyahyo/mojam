@@ -4,7 +4,7 @@ A fast, offline-capable web app for searching classical Arabic dictionaries in
 one place. Type a root or a word and get matching entries from four lexicons
 side by side.
 
-**Live:** <https://abuyahyo.github.io>
+**Live:** <https://abuyahyo.github.io/mojam/>
 
 ## Dictionaries
 
@@ -93,9 +93,6 @@ git config core.hooksPath .githooks
 - The dictionary texts are scraped from public digital editions and may contain
   occasional extraction artifacts; the renderer cleans up many of them.
 
+## O‘zbekcha qisqa tavsif
 
-## Ўзбекча қисқа тавсиф
-
-Тўртта арабча луғат, ўзаклар қидируви ва офлайн (PWA) ишлашни қўллаб-қувватловчи луғат веб-иловаси.
-
-- **Эслатма:** `Live` ҳаволаси ва луғат маълумотлари (47 MB) офлайн юкланиш тартибини репозиторийнинг GitHub Pages созламалари билан текшириб туринг.
+To‘rtta lug‘at (Lisan al-Arab, Maqayis al-Lugha, al-Mufradat va Bushro arabcha ↔ o‘zbekcha) bo‘yicha birlashgan, ildiz (o‘zak) asosidagi tezkor va to‘liq oflayn (PWA) qidiruv ilovasi.
